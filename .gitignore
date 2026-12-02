@@ -1,0 +1,8 @@
+build/
+build32/
+scratch/
+shots/
+*.exe
+*.obj
+*.bmp
+shader_log.txt
